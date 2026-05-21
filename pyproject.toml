@@ -1,0 +1,8 @@
+[project]
+name = "asgiref-stale-loop-repro"
+version = "0.1.0"
+description = "Deterministic reproducer for the asgiref #525 stale-event-loop deadlock."
+requires-python = ">=3.13"
+dependencies = [
+  "asgiref>=3.9",
+]
